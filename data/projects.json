@@ -1,6 +1,44 @@
 {
   "projects": [
     {
+      "title": "ozonefc",
+      "visible": true,
+      "isNew": true,
+      "client": "ozonefc",
+      "year": "2026",
+      "tags": [
+        "SMM"
+      ],
+      "desc": "ozonefc — сеть премиальных фитнес-клубов\nУлечшение визуальной коммуникации сети: рекламные кампании, контент для соцсетей, полиграфию и навигацию в клубах. ",
+      "cover": "",
+      "slides": [
+        {
+          "image": "/img/uploads/afisha-90-mxiilzk420q.png",
+          "caption": "акционные пост для таргета "
+        },
+        {
+          "image": "/img/uploads/afisha-dlya-targeta-mxiimlprki6.png",
+          "caption": "акционные пост для таргета "
+        },
+        {
+          "image": "/img/uploads/flow-yoga-storis-1-mxiirkiws1g.png",
+          "caption": "сторис - анонс "
+        },
+        {
+          "image": "/img/uploads/cvetnaya-2-mxiivwroqw2.png",
+          "caption": "акционные пост для таргета "
+        },
+        {
+          "image": "/img/uploads/1796396721121-image-mxiize8uu7x.png",
+          "caption": "создание ии людей  для акционных креативов"
+        },
+        {
+          "image": "/img/uploads/dlya-paralaksa-4-mxij02vm4oh.jpg",
+          "caption": "создание ии людей  для акционных креативов"
+        }
+      ]
+    },
+    {
       "slides": [
         {
           "image": "/img/uploads/photo_2026-02-15_17-19-31.jpg"
@@ -139,7 +177,7 @@
       "client": "поп-панк группа",
       "desc": "Айдентика для поп-панк группы: логотип, портреты участников, афиши, мерч и стикерпак.",
       "visible": true,
-      "isNew": true,
+      "isNew": false,
       "cover": "img/hs-ksenia.webp",
       "title": "Holy Sinners",
       "tags": [
@@ -357,6 +395,27 @@
         },
         {
           "image": "/img/uploads/изображение_2026-11-05_235705658.png"
+        },
+        {
+          "image": "/img/uploads/photo-2026-12-11-09-38-19-mxihzzvcprt.jpg"
+        },
+        {
+          "image": "/img/uploads/photo-2026-12-11-09-38-23-mxihzzve0ny.jpg"
+        },
+        {
+          "image": "/img/uploads/izobrazhenie-2026-12-11-094100657-mxii073ugr1.png"
+        },
+        {
+          "image": "/img/uploads/photo-2026-12-11-09-38-59-mxii0zd9zqm.jpg"
+        },
+        {
+          "image": "/img/uploads/photo-2026-12-11-09-39-04-mxii1f1h2sl.jpg"
+        },
+        {
+          "video": "/img/uploads/img-6583-mxii1mv9y9c.mov"
+        },
+        {
+          "image": "/img/uploads/photo-2026-12-11-09-38-15-mxii1qb4j2z.jpg"
         }
       ],
       "client": "",
