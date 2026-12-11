@@ -320,13 +320,14 @@ function say(msg, err){ const t = $("#toast"); t.textContent = msg; t.classList.
 
 /* ---------- GitHub API ---------- */
 async function gh(path, opts = {}){
+  if (!S.token) try { S.token = localStorage.getItem(TOKEN_KEY); } catch (_) {} // вход из соседней вкладки
   const r = await fetch(API + path, {
     method: opts.method || "GET",
     headers: { Authorization: `Bearer ${S.token}`, Accept: "application/vnd.github+json", ...(opts.body ? {"Content-Type":"application/json"} : {}) },
     body: opts.body ? JSON.stringify(opts.body) : undefined,
     cache: "no-store"
   });
-  if (r.status === 401) { S.token = null; try { localStorage.removeItem(TOKEN_KEY); } catch (_) {} throw new Error("GitHub не принял вход (401). Попробуй войти ещё раз."); }
+  if (r.status === 401) { try { if (localStorage.getItem(TOKEN_KEY) === S.token) localStorage.removeItem(TOKEN_KEY); } catch (_) {} S.token = null; throw new Error("Вход устарел. Не закрывай эту вкладку: открой админку в новой вкладке, войди там и снова нажми «Опубликовать» здесь."); }
   const data = r.status === 204 ? null : await r.json().catch(() => null);
   if (!r.ok) throw new Error((data && data.message) || `GitHub ответил ${r.status}`);
   return data;
